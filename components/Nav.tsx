@@ -14,7 +14,6 @@ const LINKS: { href: string; key: TranslationKey }[] = [
   { href: "/#lookbook", key: "nav_lookbook" },
   { href: "/galleri", key: "nav_gallery" },
   { href: "/#priser", key: "nav_prices" },
-  { href: "/#om", key: "nav_about" },
 ];
 
 const TOGGLE_CLASS =

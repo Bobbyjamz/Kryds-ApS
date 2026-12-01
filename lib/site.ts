@@ -29,9 +29,6 @@ export const site = {
   showImageHints: true,
 };
 
-/** Startpris i kr. for et jakkesæt — vises som "Jakkesæt fra 1.699 kr." */
-export const startPrice = 1699;
-
 /** Kun beløbet, fx "1.699" (dansk) eller "1,699" (engelsk) */
 export function formatAmount(amount: number, lang: Lang): string {
   return amount.toLocaleString(lang === "da" ? "da-DK" : "en-GB");

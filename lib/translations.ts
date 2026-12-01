@@ -7,7 +7,6 @@ const da = {
   nav_process: "Sådan foregår det",
   nav_lookbook: "Lookbook",
   nav_prices: "Pris",
-  nav_about: "Om os",
   nav_faq: "Spørgsmål & svar",
   nav_book: "Book tid",
   topbar_note: "Gratis prøvning · Klar på en uge",
@@ -37,15 +36,6 @@ const da = {
   hero_point_2: "Tilpasset af skrædder",
   hero_point_3: "Klar på en uge",
 
-  // Ticker
-  ticker_1: "Ægte uld, ikke polyester",
-  ticker_2: "Næsten skræddersyet",
-  ticker_3: "Tilpasset af skrædder",
-  ticker_4: "Klar på en uge",
-  ticker_5: "Bryllup",
-  ticker_6: "Black tie",
-  ticker_7: "Jakkesæt fra {price}",
-  ticker_8: "København",
 
   // Kollektion
   col_eyebrow: "Kollektion",
@@ -84,22 +74,6 @@ const da = {
   look_cta: "Book en prøvning",
   look_all: "Se hele galleriet",
 
-  // Hvorfor
-  why_eyebrow: "Hvorfor Atelier",
-  why_h2: "Næsten skræddersyet.",
-  why_h2_accent: "Fair pris.",
-  why_1_title: "Tilpasset af skrædder",
-  why_1_desc: "Vi tager udgangspunkt i et færdigt jakkesæt, og vores skrædder tilpasser det til dine mål.",
-  why_2_title: "Ægte uld, ikke polyester",
-  why_2_desc: "Alle vores jakkesæt er i uld. Uld ånder, holder formen og falder pænere end polyester.",
-  why_3_title: "Fair priser",
-  why_3_desc: "Skrædderoplevelsen behøver ikke koste en formue. Vi holder prisen nede, ikke kvaliteten.",
-  why_4_title: "Stort udvalg på lager",
-  why_4_desc: "Mange snit, farver og størrelser at vælge imellem, til både hverdag og fest.",
-  why_5_title: "Klar på en uge",
-  why_5_desc: "Jakkesættet ligger klar på lageret, så du venter kun på tilpasningen. Efter en uge kan du hente det.",
-  why_6_title: "Se det, før du køber",
-  why_6_desc: "Du prøver det rigtige jakkesæt på i stedet for at vælge ud fra en stofprøve.",
 
   // Pris
   price_eyebrow: "Pris",
@@ -115,14 +89,15 @@ const da = {
   price_f4: "Klar til afhentning på en uge",
   price_cta: "Book tid",
   price_note: "Prisen på tilpasning afhænger af, hvad der skal justeres. Den får du af skrædderen, før vi går i gang.",
+  offer_label: "Juletilbud",
+  offer_until: "Til og med 24. december",
+  offer_ends: "Juletilbuddet slutter om",
+  offer_after: "Pris efter jul: {price}",
+  cd_days: "dage",
+  cd_hours: "timer",
+  cd_min: "min",
+  cd_sec: "sek",
 
-  // Grupper
-  group_eyebrow: "Bryllup · Galla · Firmafest",
-  group_h2: "Skal I være",
-  group_h2_accent: "flere?",
-  group_text:
-    "Book en tid til hele selskabet, uanset om det er gommen og forloverne, studenterne til gallafesten eller kollegaerne. Vi hjælper jer med at finde jakkesæt, der passer sammen, og skrædderen tilpasser hvert enkelt.",
-  group_cta: "Book tid til selskabet",
 
   // Spørgsmål & svar
   faq_eyebrow: "Spørgsmål & svar",
@@ -141,15 +116,6 @@ const da = {
   faq_6_q: "Kan vi komme flere, fx til et bryllup?",
   faq_6_a: "Ja. Book en tid til hele selskabet, så hjælper vi jer med at finde jakkesæt, der passer sammen, og skrædderen tilpasser hvert enkelt.",
 
-  // Om
-  about_eyebrow: "Om Atelier",
-  about_h2: "Skrædderens pasform.",
-  about_h2_accent: "Hyldens pris.",
-  about_p1:
-    "Atelier er skabt ud fra en enkel idé: Alle fortjener et jakkesæt, der sidder godt, uden at det skal koste en formue.",
-  about_p2:
-    "Derfor starter vi med jakkesæt i ægte uld fra vores eget lager og lader vores skrædder tilpasse dem til dig. Du får skrædderoplevelsen og en pasform, der næsten er skræddersyet, til en pris de fleste kan være med på.",
-  about_cta: "Book en tid",
 
   // Booking
   book_eyebrow: "Book tid",
@@ -214,7 +180,6 @@ const en: Record<TranslationKey, string> = {
   nav_process: "How it works",
   nav_lookbook: "Lookbook",
   nav_prices: "Price",
-  nav_about: "About",
   nav_faq: "Questions & answers",
   nav_book: "Book now",
   topbar_note: "Free fitting · Ready in one week",
@@ -243,14 +208,6 @@ const en: Record<TranslationKey, string> = {
   hero_point_2: "Fitted by a tailor",
   hero_point_3: "Ready in a week",
 
-  ticker_1: "Real wool, not polyester",
-  ticker_2: "Almost bespoke",
-  ticker_3: "Fitted by a tailor",
-  ticker_4: "Ready in a week",
-  ticker_5: "Wedding",
-  ticker_6: "Black tie",
-  ticker_7: "Suits from {price}",
-  ticker_8: "Copenhagen",
 
   col_eyebrow: "Collection",
   col_h2: "Choose your",
@@ -285,21 +242,6 @@ const en: Record<TranslationKey, string> = {
   look_cta: "Book a fitting",
   look_all: "See the full gallery",
 
-  why_eyebrow: "Why Atelier",
-  why_h2: "Almost bespoke.",
-  why_h2_accent: "Fair price.",
-  why_1_title: "Fitted by a tailor",
-  why_1_desc: "We start from a finished suit, and our tailor adjusts it to your measurements.",
-  why_2_title: "Real wool, not polyester",
-  why_2_desc: "All our suits are wool. Wool breathes, holds its shape and drapes better than polyester.",
-  why_3_title: "Fair prices",
-  why_3_desc: "The tailoring experience shouldn't cost a fortune. We keep the price down, not the quality.",
-  why_4_title: "Large selection in stock",
-  why_4_desc: "Plenty of cuts, colours and sizes to choose from, for every day and celebrations.",
-  why_5_title: "Ready in a week",
-  why_5_desc: "The suit is already in stock, so you only wait for the alterations. After a week you can pick it up.",
-  why_6_title: "See it before you buy",
-  why_6_desc: "You try on the actual suit instead of choosing from a fabric swatch.",
 
   price_eyebrow: "Price",
   price_h2: "A suit that fits,",
@@ -314,13 +256,15 @@ const en: Record<TranslationKey, string> = {
   price_f4: "Ready for pick-up in a week",
   price_cta: "Book now",
   price_note: "The price of alterations depends on what needs adjusting. The tailor gives it to you before any work begins.",
+  offer_label: "Christmas offer",
+  offer_until: "Until 24 December",
+  offer_ends: "The Christmas offer ends in",
+  offer_after: "Price after Christmas: {price}",
+  cd_days: "days",
+  cd_hours: "hrs",
+  cd_min: "min",
+  cd_sec: "sec",
 
-  group_eyebrow: "Weddings · Galas · Company parties",
-  group_h2: "Coming as a",
-  group_h2_accent: "group?",
-  group_text:
-    "Book a time for the whole party, whether it's the groom and best men, students heading to their gala or colleagues. We help you find suits that go together, and the tailor fits each one.",
-  group_cta: "Book for your group",
 
   faq_eyebrow: "Questions & answers",
   faq_h2: "Good to",
@@ -338,14 +282,6 @@ const en: Record<TranslationKey, string> = {
   faq_6_q: "Can we come as a group, e.g. for a wedding?",
   faq_6_a: "Yes. Book a time for the whole party, and we will help you find suits that go together. The tailor fits each one.",
 
-  about_eyebrow: "About Atelier",
-  about_h2: "Tailored fit.",
-  about_h2_accent: "Off-the-rack price.",
-  about_p1:
-    "Atelier was founded on a simple idea: everyone deserves a suit that fits well, without it costing a fortune.",
-  about_p2:
-    "That's why we start with real wool suits from our own stock and let our tailor fit them to you. You get the tailoring experience and an almost bespoke fit, at a price most people can afford.",
-  about_cta: "Book a time",
 
   book_eyebrow: "Book now",
   book_h2: "Book your",

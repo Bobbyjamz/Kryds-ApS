@@ -3,13 +3,14 @@
 import SectionHeading from "./SectionHeading";
 import { useReveal } from "@/hooks/useReveal";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { startPrice, formatPrice } from "@/lib/site";
+import { formatPrice } from "@/lib/site";
+import { useOffer } from "@/hooks/useOffer";
 import { FAQ_NUMBERS, type TranslationKey } from "@/lib/translations";
 
 export default function Faq() {
   const ref = useReveal<HTMLElement>();
   const { t, lang } = useLanguage();
-  const price = formatPrice(startPrice, lang);
+  const price = formatPrice(useOffer().price, lang);
 
   return (
     <section id="faq" className="section border-t border-[var(--hairline)]" ref={ref}>

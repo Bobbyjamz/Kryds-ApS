@@ -5,7 +5,8 @@ import ScrollToTop from "@/components/ScrollToTop";
 import { LanguageProvider } from "@/contexts/LanguageContext";
 import { ThemeProvider } from "@/contexts/ThemeContext";
 import { themeInitScript } from "@/lib/theme";
-import { site, siteUrl, startPrice, formatPrice } from "@/lib/site";
+import { site, siteUrl, formatPrice } from "@/lib/site";
+import { BUILD_TIME, offerAt } from "@/lib/pricing";
 
 const serif = Cormorant_Garamond({
   subsets: ["latin"],
@@ -30,8 +31,15 @@ const sans = Jost({
   display: "swap",
 });
 
-const title = `Jakkesæt i København fra ${formatPrice(startPrice, "da")} | ${site.name}`;
-const description = `Jakkesæt i ægte uld fra vores lager, tilpasset af skrædder i København. Næsten skræddersyet, fra ${formatPrice(startPrice, "da")}. Business, bryllup og smoking.`;
+// Søgemaskinetekst følger prisen på byggetidspunktet — deploy igen efter juletilbuddet (se lib/pricing.ts)
+const offer = offerAt(BUILD_TIME);
+const priceText = formatPrice(offer.price, "da");
+const title = offer.isChristmas
+  ? `Juletilbud: jakkesæt i ægte uld til ${priceText} | ${site.name}`
+  : `Jakkesæt i København fra ${priceText} | ${site.name}`;
+const description = `Jakkesæt i ægte uld fra vores lager, tilpasset af skrædder i København og klar på en uge. ${
+  offer.isChristmas ? `Juletilbud ${priceText} til og med 24. december.` : `Fra ${priceText}.`
+} Book en gratis prøvning.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),

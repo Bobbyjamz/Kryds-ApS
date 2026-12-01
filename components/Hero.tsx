@@ -2,10 +2,13 @@
 
 import { useEffect, useRef } from "react";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { startPrice, formatAmount } from "@/lib/site";
+import { formatAmount } from "@/lib/site";
+import { useOffer } from "@/hooks/useOffer";
+import Countdown from "./Countdown";
 
 export default function Hero() {
   const { t, lang } = useLanguage();
+  const offer = useOffer();
   const videoRef = useRef<HTMLVideoElement>(null);
   const points = [t("hero_point_1"), t("hero_point_2"), t("hero_point_3")];
 
@@ -57,13 +60,18 @@ export default function Hero() {
           >
             {t("hero_desc")}
           </p>
-          <p className="flex items-baseline gap-3 mt-9 opacity-0 animate-fadeup" style={{ animationDelay: ".55s" }}>
-            <span className="font-sans text-[11px] tracking-[.28em] uppercase text-cream/60">{t("hero_price_label")}</span>
-            <span className="font-serif text-[40px] leading-none text-gold lining-nums">
-              {formatAmount(startPrice, lang)}
-              <span className="text-[22px] ml-[6px]">{t("price_currency")}</span>
-            </span>
-          </p>
+          <div className="mt-9 opacity-0 animate-fadeup" style={{ animationDelay: ".55s" }}>
+            <p className="flex items-baseline flex-wrap gap-x-3 gap-y-1">
+              <span className="font-sans text-[11px] tracking-[.28em] uppercase text-gold">
+                {offer.isChristmas ? t("offer_label") : t("hero_price_label")}
+              </span>
+              <span className="font-serif text-[44px] leading-none text-gold lining-nums">
+                {formatAmount(offer.price, lang)}
+                <span className="text-[22px] ml-[6px]">{t("price_currency")}</span>
+              </span>
+            </p>
+            {offer.isChristmas && <Countdown className="mt-5" />}
+          </div>
           <div className="flex flex-wrap gap-4 mt-8 opacity-0 animate-fadeup" style={{ animationDelay: ".65s" }}>
             <a href="#book" className="btn-gold">{t("hero_btn_book")}</a>
             <a href="#kollektion" className="btn-outline">{t("hero_btn_collection")}</a>

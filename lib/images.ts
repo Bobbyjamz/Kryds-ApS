@@ -11,7 +11,6 @@ export const IMAGE_SLOTS = {
   "variant-navy":        { file: "variant-navy",          ratio: "3/4", label: "Variant: navy" },
   "variant-naalestribe": { file: "variant-naalestribe",   ratio: "3/4", label: "Variant: nålestribe" },
   "variant-vest":        { file: "variant-vest",          ratio: "3/4", label: "Variant: vest" },
-  atelier:             { file: "atelier",               ratio: "4/5", label: "Atelieret" },
 } as const;
 
 export type ImageSlot = keyof typeof IMAGE_SLOTS;

@@ -45,7 +45,7 @@ læg bare billedet i `public/billeder/` med det rigtige navn, så dukker det op 
 | Hvad                                    | Fil                    |
 |-----------------------------------------|------------------------|
 | Telefon, e-mail, adresse, åbningstider, Instagram/Facebook, CVR | `lib/site.ts` |
-| Startpris ("Jakkesæt fra 1.699 kr.")    | `lib/site.ts` → `startPrice` |
+| Priser og juletilbud (1.999 kr. til 24/12, derefter 2.500 kr.) | `lib/pricing.ts` |
 | Alle tekster på dansk og engelsk, inkl. spørgsmål & svar (`faq_*`) | `lib/translations.ts`  |
 | Privatlivspolitik                       | `app/privatlivspolitik/page.tsx` |
 
@@ -75,7 +75,7 @@ app/
 ├── page.tsx                # Forsiden (finder billeder i public/billeder/)
 ├── privatlivspolitik/      # Privatlivspolitik
 └── api/booking/            # Booking-formular → mail
-components/                 # Sektioner: Hero, Collection, Process, Lookbook, WhyAtelier, Pricing, About, Booking …
+components/                 # Sektioner: Hero, Collection, Process, Pricing, Lookbook, Faq, Booking …
 contexts/                   # Tema (sort/hvid), sprog (DA/EN) + billeder
 lib/
 ├── site.ts                 # Virksomhedsoplysninger + startpris
