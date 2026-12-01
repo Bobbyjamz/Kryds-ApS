@@ -31,12 +31,10 @@ const sans = Jost({
   display: "swap",
 });
 
-// Søgemaskinetekst følger prisen på byggetidspunktet — deploy igen efter juletilbuddet (se lib/pricing.ts)
+// Fanen viser kun navnet. Beskrivelsen følger prisen på byggetidspunktet — deploy igen efter juletilbuddet (se lib/pricing.ts)
 const offer = offerAt(BUILD_TIME);
 const priceText = formatPrice(offer.price, "da");
-const title = offer.isChristmas
-  ? `Juletilbud: jakkesæt i ægte uld til ${priceText} | ${site.name}`
-  : `Jakkesæt i København fra ${priceText} | ${site.name}`;
+const title = site.name;
 const description = `Jakkesæt i ægte uld fra vores lager, tilpasset af skrædder i København og klar på en uge. ${
   offer.isChristmas ? `Juletilbud ${priceText} til og med 24. december.` : `Fra ${priceText}.`
 } Book en gratis prøvning.`;
